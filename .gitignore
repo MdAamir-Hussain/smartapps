@@ -1,0 +1,58 @@
+# ── Python ─────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ── Virtual Environment ───────────────
+.venv/
+venv/
+env/
+
+# ── Environment Variables ─────────────
+.env
+.env.*
+!.env.example
+
+# ── Logs ─────────────────────────────
+*.log
+
+# ── IDE / Editor ─────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS Files ─────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Streamlit ────────────────────────
+.streamlit/secrets.toml
+
+# ── Database / Dumps ────────────────
+*.sqlite3
+*.db
+*.sql
+
+# ── Uploaded Images (IMPORTANT) ─────
+uploads/
+images/
+data/
+
+# ── Docker ──────────────────────────
+docker-data/
+*.tar
+
+# ── Cache ───────────────────────────
+.cache/
+pytest_cache/
+
+# ── Temporary ───────────────────────
+tmp/
+temp/
